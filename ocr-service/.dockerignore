@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+tests/
+models/*/inference.onnx
+models/*/inference.yml
+models/**/*.part

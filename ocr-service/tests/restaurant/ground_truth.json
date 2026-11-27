@@ -1,0 +1,362 @@
+{
+ "padang_clean.png": {
+  "items": [
+   {
+    "name": "Nasi Rendang",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Es Jeruk",
+    "quantity": 3,
+    "unitPrice": 8000,
+    "lineTotal": 24000
+   },
+   {
+    "name": "Teh Tawar",
+    "quantity": 1,
+    "unitPrice": 3000,
+    "lineTotal": 3000
+   },
+   {
+    "name": "Ayam Pop",
+    "quantity": 2,
+    "unitPrice": 22000,
+    "lineTotal": 44000
+   }
+  ],
+  "subtotal": 121000,
+  "taxAmount": 12100,
+  "serviceAmount": 6050,
+  "total": 139150,
+  "distortion": "clean"
+ },
+ "padang_photo.jpg": {
+  "items": [
+   {
+    "name": "Nasi Rendang",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Es Jeruk",
+    "quantity": 3,
+    "unitPrice": 8000,
+    "lineTotal": 24000
+   },
+   {
+    "name": "Teh Tawar",
+    "quantity": 1,
+    "unitPrice": 3000,
+    "lineTotal": 3000
+   },
+   {
+    "name": "Ayam Pop",
+    "quantity": 2,
+    "unitPrice": 22000,
+    "lineTotal": 44000
+   }
+  ],
+  "subtotal": 121000,
+  "taxAmount": 12100,
+  "serviceAmount": 6050,
+  "total": 139150,
+  "distortion": "photo"
+ },
+ "padang_lowres.jpg": {
+  "items": [
+   {
+    "name": "Nasi Rendang",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Es Jeruk",
+    "quantity": 3,
+    "unitPrice": 8000,
+    "lineTotal": 24000
+   },
+   {
+    "name": "Teh Tawar",
+    "quantity": 1,
+    "unitPrice": 3000,
+    "lineTotal": 3000
+   },
+   {
+    "name": "Ayam Pop",
+    "quantity": 2,
+    "unitPrice": 22000,
+    "lineTotal": 44000
+   }
+  ],
+  "subtotal": 121000,
+  "taxAmount": 12100,
+  "serviceAmount": 6050,
+  "total": 139150,
+  "distortion": "lowres"
+ },
+ "cafe_clean.png": {
+  "items": [
+   {
+    "name": "Kopi Susu",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Croissant",
+    "quantity": 1,
+    "unitPrice": 28000,
+    "lineTotal": 28000
+   },
+   {
+    "name": "Matcha Latte",
+    "quantity": 1,
+    "unitPrice": 32000,
+    "lineTotal": 32000
+   }
+  ],
+  "subtotal": 110000,
+  "taxAmount": 11550,
+  "serviceAmount": 5500,
+  "total": 127050,
+  "distortion": "clean"
+ },
+ "cafe_photo.jpg": {
+  "items": [
+   {
+    "name": "Kopi Susu",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Croissant",
+    "quantity": 1,
+    "unitPrice": 28000,
+    "lineTotal": 28000
+   },
+   {
+    "name": "Matcha Latte",
+    "quantity": 1,
+    "unitPrice": 32000,
+    "lineTotal": 32000
+   }
+  ],
+  "subtotal": 110000,
+  "taxAmount": 11550,
+  "serviceAmount": 5500,
+  "total": 127050,
+  "distortion": "photo"
+ },
+ "cafe_lowres.jpg": {
+  "items": [
+   {
+    "name": "Kopi Susu",
+    "quantity": 2,
+    "unitPrice": 25000,
+    "lineTotal": 50000
+   },
+   {
+    "name": "Croissant",
+    "quantity": 1,
+    "unitPrice": 28000,
+    "lineTotal": 28000
+   },
+   {
+    "name": "Matcha Latte",
+    "quantity": 1,
+    "unitPrice": 32000,
+    "lineTotal": 32000
+   }
+  ],
+  "subtotal": 110000,
+  "taxAmount": 11550,
+  "serviceAmount": 5500,
+  "total": 127050,
+  "distortion": "lowres"
+ },
+ "bakso_clean.png": {
+  "items": [
+   {
+    "name": "Mie Ayam",
+    "quantity": 1,
+    "unitPrice": 18000,
+    "lineTotal": 18000
+   },
+   {
+    "name": "Bakso Urat",
+    "quantity": 2,
+    "unitPrice": 20000,
+    "lineTotal": 40000
+   },
+   {
+    "name": "Es Teh",
+    "quantity": 2,
+    "unitPrice": 4000,
+    "lineTotal": 8000
+   }
+  ],
+  "subtotal": null,
+  "taxAmount": null,
+  "serviceAmount": null,
+  "total": 66000,
+  "distortion": "clean"
+ },
+ "bakso_photo.jpg": {
+  "items": [
+   {
+    "name": "Mie Ayam",
+    "quantity": 1,
+    "unitPrice": 18000,
+    "lineTotal": 18000
+   },
+   {
+    "name": "Bakso Urat",
+    "quantity": 2,
+    "unitPrice": 20000,
+    "lineTotal": 40000
+   },
+   {
+    "name": "Es Teh",
+    "quantity": 2,
+    "unitPrice": 4000,
+    "lineTotal": 8000
+   }
+  ],
+  "subtotal": null,
+  "taxAmount": null,
+  "serviceAmount": null,
+  "total": 66000,
+  "distortion": "photo"
+ },
+ "bakso_lowres.jpg": {
+  "items": [
+   {
+    "name": "Mie Ayam",
+    "quantity": 1,
+    "unitPrice": 18000,
+    "lineTotal": 18000
+   },
+   {
+    "name": "Bakso Urat",
+    "quantity": 2,
+    "unitPrice": 20000,
+    "lineTotal": 40000
+   },
+   {
+    "name": "Es Teh",
+    "quantity": 2,
+    "unitPrice": 4000,
+    "lineTotal": 8000
+   }
+  ],
+  "subtotal": null,
+  "taxAmount": null,
+  "serviceAmount": null,
+  "total": 66000,
+  "distortion": "lowres"
+ },
+ "sate_clean.png": {
+  "items": [
+   {
+    "name": "Sate Ayam",
+    "quantity": 2,
+    "unitPrice": 30000,
+    "lineTotal": 60000
+   },
+   {
+    "name": "Lontong",
+    "quantity": 2,
+    "unitPrice": 5000,
+    "lineTotal": 10000
+   },
+   {
+    "name": "Sate Kambing",
+    "quantity": 1,
+    "unitPrice": 45000,
+    "lineTotal": 45000
+   },
+   {
+    "name": "Jus Alpukat",
+    "quantity": 1,
+    "unitPrice": 15000,
+    "lineTotal": 15000
+   }
+  ],
+  "subtotal": 130000,
+  "taxAmount": 13000,
+  "serviceAmount": null,
+  "total": 143000,
+  "distortion": "clean"
+ },
+ "sate_photo.jpg": {
+  "items": [
+   {
+    "name": "Sate Ayam",
+    "quantity": 2,
+    "unitPrice": 30000,
+    "lineTotal": 60000
+   },
+   {
+    "name": "Lontong",
+    "quantity": 2,
+    "unitPrice": 5000,
+    "lineTotal": 10000
+   },
+   {
+    "name": "Sate Kambing",
+    "quantity": 1,
+    "unitPrice": 45000,
+    "lineTotal": 45000
+   },
+   {
+    "name": "Jus Alpukat",
+    "quantity": 1,
+    "unitPrice": 15000,
+    "lineTotal": 15000
+   }
+  ],
+  "subtotal": 130000,
+  "taxAmount": 13000,
+  "serviceAmount": null,
+  "total": 143000,
+  "distortion": "photo"
+ },
+ "sate_lowres.jpg": {
+  "items": [
+   {
+    "name": "Sate Ayam",
+    "quantity": 2,
+    "unitPrice": 30000,
+    "lineTotal": 60000
+   },
+   {
+    "name": "Lontong",
+    "quantity": 2,
+    "unitPrice": 5000,
+    "lineTotal": 10000
+   },
+   {
+    "name": "Sate Kambing",
+    "quantity": 1,
+    "unitPrice": 45000,
+    "lineTotal": 45000
+   },
+   {
+    "name": "Jus Alpukat",
+    "quantity": 1,
+    "unitPrice": 15000,
+    "lineTotal": 15000
+   }
+  ],
+  "subtotal": 130000,
+  "taxAmount": 13000,
+  "serviceAmount": null,
+  "total": 143000,
+  "distortion": "lowres"
+ }
+}

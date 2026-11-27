@@ -1,0 +1,7 @@
+# Models are fetched + sha256-verified by fetch_models.py, never committed (dict.txt files are).
+models/*/inference.onnx
+models/*/inference.yml
+models/**/*.part
+.venv/
+__pycache__/
+*.pyc

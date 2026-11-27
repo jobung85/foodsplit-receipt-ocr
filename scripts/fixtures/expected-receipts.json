@@ -1,0 +1,152 @@
+{
+ "ocr-receipt-bakso.json": {
+  "items": [
+   [
+    "Mie Ayam",
+    1,
+    18000,
+    18000
+   ],
+   [
+    "Bakso Urat",
+    2,
+    20000,
+    40000
+   ],
+   [
+    "Es Teh",
+    2,
+    4000,
+    8000
+   ]
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service": null,
+  "total": 66000
+ },
+ "ocr-receipt-bakso_photo.json": {
+  "items": [
+   [
+    "Mie Ayam",
+    1,
+    18000,
+    18000
+   ],
+   [
+    "Bakso Urat",
+    2,
+    20000,
+    40000
+   ],
+   [
+    "Es Teh",
+    2,
+    4000,
+    8000
+   ]
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service": null,
+  "total": 66000
+ },
+ "ocr-receipt-cafe_photo.json": {
+  "items": [
+   [
+    "Kopi Susu",
+    2,
+    25000,
+    50000
+   ],
+   [
+    "Croissant",
+    1,
+    28000,
+    28000
+   ],
+   [
+    "Matcha Latte",
+    1,
+    32000,
+    32000
+   ]
+  ],
+  "subtotal": 110000,
+  "tax": 11550,
+  "service": 5500,
+  "total": 127050
+ },
+ "ocr-receipt-padang_photo.json": {
+  "items": [
+   [
+    "Nasi Rendang",
+    2,
+    25000,
+    50000
+   ],
+   [
+    "Es Jeruk",
+    3,
+    8000,
+    24000
+   ],
+   [
+    "Teh Tawar",
+    1,
+    3000,
+    3000
+   ],
+   [
+    "Ayam Pop",
+    2,
+    22000,
+    44000
+   ]
+  ],
+  "subtotal": 121000,
+  "tax": 12100,
+  "service": 6050,
+  "total": 139150
+ },
+ "ocr-receipt-shell_gas.json": {
+  "items": [
+   [
+    "04 UNLD",
+    1,
+    2.97,
+    2.97
+   ]
+  ],
+  "subtotal": null,
+  "tax": null,
+  "service": null,
+  "total": 20
+ },
+ "ocr-receipt-zz_12mp.json": {
+  "items": [
+   [
+    "Kopi Susu",
+    2,
+    25000,
+    50000
+   ],
+   [
+    "Croissant",
+    1,
+    28000,
+    28000
+   ],
+   [
+    "Matcha Latte",
+    1,
+    32000,
+    32000
+   ]
+  ],
+  "subtotal": 110000,
+  "tax": 11550,
+  "service": 5500,
+  "total": 127050
+ }
+}

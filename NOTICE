@@ -1,0 +1,18 @@
+FoodSplit
+Copyright (c) 2026 Jonathan Handoyo. Licensed under the MIT License (see LICENSE).
+
+This project uses the following third-party components, licensed under the
+Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0):
+
+- RapidOCR — https://github.com/RapidAI/RapidOCR
+  Copyright RapidAI contributors. Installed as a Python dependency of ocr-service/.
+
+- PaddleOCR PP-OCRv5 models and character dictionaries — https://github.com/PaddlePaddle/PaddleOCR
+  Copyright PaddlePaddle Authors.
+  The model weights are downloaded from the PaddlePaddle Hugging Face repositories by
+  ocr-service/fetch_models.py (pinned commits listed in ocr-service/models/SOURCES.txt) and are
+  not redistributed here. The character dictionary files under ocr-service/models/*/dict.txt
+  are redistributed unmodified from those repositories.
+
+These components are provided "AS IS", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND.
+See the Apache License 2.0 for the specific language governing permissions and limitations.

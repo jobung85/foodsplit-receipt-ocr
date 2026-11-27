@@ -1,0 +1,35 @@
+{
+  "name": "food-split",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:cleanup": "npx -y tsx scripts/test-attachment-cleanup.ts",
+    "test:pick": "npx -y tsx scripts/test-scan-pick.ts",
+    "test:parse": "npx -y tsx scripts/test-receipt-parse.ts",
+    "test": "npm run test:parse && npm run test:pick && npm run test:cleanup && npm run test:host-share && npm run test:multi-group",
+    "test:host-share": "npx -y tsx scripts/test-host-sharing.ts",
+    "test:multi-group": "npx -y tsx scripts/test-multi-group.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.787.0",
+    "@libsql/client": "^0.14.0",
+    "@vercel/blob": "^2.8.2",
+    "next": "^14.2.29",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.57",
+    "@types/react": "^18.3.23",
+    "@types/react-dom": "^18.3.7",
+    "@types/uuid": "^10.0.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.4",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  }
+}
